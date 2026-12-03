@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F3EEFA;
+    color: #654A83;
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+main {
+    width: 100%;
+    max-width: 750px;
+    background-color: #FFFFFF;
+    border: 2px solid #D8C5ED;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+header {
+    margin-bottom: 25px;
+}
+h1 {
+    font-size: 36px;
+    color: #654A83;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #D8C5ED;
+    border-radius: 8px;
+    background-color: #FAF7FD;
+}
+
+#hours {
+    width: 85px;
+    padding: 14px;
+    border: 1px solid #D8C5ED;
+    border-radius: 8px;
+    background-color: #FAF7FD;
+}
+
+button {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.add_button {
+    background-color: #CBB3E8;
+    color: #493365;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 25px;
+    font-weight: bold;
+}
+
+.add_button:hover {
+    background-color: #B99AD9;
+}
+
+.filter-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav button {
+    background-color: transparent;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    padding: 7px 12px;
+    color: #654A83;
+}
+
+nav .selected {
+    background-color: #CBB3E8;
+    border-color: #CBB3E8;
+    color: #493365;
+    font-weight: bold;
+}
+
+nav button:hover {
+    background-color: #F3EEFA;
+}
+
+.mark-all-done,
+.clear-completed {
+    background-color: transparent;
+    border: none;
+    color: #654A83;
+    text-decoration: underline;
+}
+
+#task_list {
+    width: 100%;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 5px;
+    border-bottom: 1px solid #E5D9F0;
+}
+
+.task input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #B99AD9;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.task label {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-size: 17px;
+}
+
+.task input:checked + label {
+    text-decoration: line-through;
+    color: #B2A5BF;
+}
+
+.difficulty {
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 6px 12px;
+    white-space: nowrap;
+}
+
+.easy {
+    background-color: #F3EEFA;
+    border: 1px solid #D8C5ED;
+    color: #654A83;
+}
+
+.medium {
+    background-color: #CBB3E8;
+    border: 1px solid #B99AD9;
+    color: #493365;
+}
+
+.hard {
+    background-color: #654A83;
+    border: 1px solid #654A83;
+    color: #FFFFFF;
+}
+
+.task input:checked ~ .difficulty {
+    opacity: 0.5;
+}
+
+.delete_button {
+    background-color: transparent;
+    border: none;
+    color: #654A83;
+    font-size: 24px;
+    padding: 0 5px;
+}
+
+.delete_button:hover {
+    color: #C0392B;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    color: #654A83;
+    font-size: 15px;
+}
+
+.hint {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #654A83;
+}
+
+@media (max-width: 550px) {
+    main {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    #hours {
+        width: 60px;
+        padding: 10px;
+    }
+
+    .add_button {
+        padding: 10px 15px;
+    }
+
+    .filter-row {
+        flex-wrap: wrap;
+    }
+
+    .task {
+        gap: 8px;
+    }
+
+    .task label {
+        font-size: 14px;
+    }
+
+    .difficulty {
+        font-size: 11px;
+        padding: 5px 8px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
